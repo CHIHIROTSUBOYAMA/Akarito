@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AKARITO Inc. — 街に、あかりを灯す。</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;family=Space+Grotesk:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-screen-label="AKARITO Top">
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <a class="brand" href="#top">
+    <span class="dot"></span>
+    <span>AKARITO</span>
+    <small>アカリト電設</small>
+  </a>
+  <nav class="site-nav en">
+    <a href="#story">STORY</a>
+    <a href="#services">WHAT WE DO</a>
+    <a href="#works">WORKS</a>
+    <a href="#topics">TOPICS</a>
+    <a class="btn-contact" href="#contact"><span class="spark"></span>CONTACT</a>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" data-screen-label="Hero">
+  <div class="hero-bg-gradient"></div>
+  <div class="particles"></div>
+
+  <div class="hero-copy">
+    <div class="wrap">
+      <p class="hero-eyebrow"><span class="rule"></span><span class="mono">AKARITO Inc. — Lighting &amp; Electrical Design</span></p>
+      <h1 class="hero-title">
+        <span class="line"><span>街に、<em class="lit" style="font-style:normal;">あかり</em>を。</span></span>
+        <span class="line"><span>未来に、わくわくを。</span></span>
+      </h1>
+      <p class="hero-sub en">We light up the city — one window at a time.</p>
+    </div>
+  </div>
+
+  <!-- line-art city -->
+  <div class="city" aria-hidden="true">
+    <svg viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice">
+      <!-- distant skyline (dim) -->
+      <g class="stroke stroke-dim">
+        <path class="draw" d="M0 360 h30 v-70 h44 v70 h26 v-110 h52 v110 h20 v-60 h40 v60"></path>
+        <path class="draw" d="M600 360 v-90 h36 v90 h24 v-140 h46 v140 h30 v-80 h38 v80"></path>
+        <path class="draw" d="M1340 360 v-100 h40 v100 h30 v-60 h30 v60"></path>
+      </g>
+
+      <!-- buildings (main, line art) -->
+      <g class="stroke">
+        <path class="draw" d="M60 410 V250 h96 v160"></path>
+        <path class="draw" d="M84 250 v-22 h48 v22"></path>
+        <path class="draw" d="M178 410 V190 h74 v220"></path>
+        <path class="draw" d="M215 190 v-34"></path>
+        <path class="draw" d="M274 410 V286 h110 v124"></path>
+        <path class="draw" d="M408 410 V150 h88 v260"></path>
+        <path class="draw" d="M430 150 v-26 h44 v26"></path>
+        <path class="draw" d="M452 124 v-30"></path>
+        <path class="draw" d="M518 410 V264 h70 v146"></path>
+        <path class="draw" d="M906 410 V216 h84 v194"></path>
+        <path class="draw" d="M1012 410 V130 h96 v280"></path>
+        <path class="draw" d="M1060 130 v-38"></path>
+        <path class="draw" d="M1130 410 V272 h104 v138"></path>
+        <path class="draw" d="M1256 410 V206 h76 v204"></path>
+        <path class="draw" d="M1274 206 v-20 h40 v20"></path>
+      </g>
+
+      <!-- antenna beacons -->
+      <circle class="beacon" cx="452" cy="92" r="3.5"></circle>
+      <circle class="beacon" cx="1060" cy="90" r="3.5" style="animation-delay:1.1s"></circle>
+      <circle class="beacon" cx="215" cy="154" r="3" style="animation-delay:0.5s"></circle>
+
+      <!-- ferris wheel -->
+      <g class="stroke">
+        <g class="wheel-rotor">
+          <circle class="draw" cx="730" cy="270" r="86"></circle>
+          <circle class="draw" cx="730" cy="270" r="62"></circle>
+          <path class="draw" d="M730 184 v172 M644 270 h172 M669 209 l122 122 M791 209 l-122 122"></path>
+        </g>
+        <path class="draw" d="M700 410 l30 -130 l30 130"></path>
+      </g>
+      <g>
+        <circle class="lamp-light" cx="730" cy="270" r="5"></circle>
+        <circle class="lamp-light" cx="730" cy="184" r="3" style="animation-delay:.4s"></circle>
+        <circle class="lamp-light" cx="816" cy="270" r="3" style="animation-delay:.9s"></circle>
+        <circle class="lamp-light" cx="730" cy="356" r="3" style="animation-delay:1.4s"></circle>
+        <circle class="lamp-light" cx="644" cy="270" r="3" style="animation-delay:1.9s"></circle>
+        <circle class="lamp-light" cx="791" cy="209" r="3" style="animation-delay:2.2s"></circle>
+        <circle class="lamp-light" cx="669" cy="331" r="3" style="animation-delay:2.6s"></circle>
+        <circle class="lamp-light" cx="669" cy="209" r="3" style="animation-delay:3s"></circle>
+        <circle class="lamp-light" cx="791" cy="331" r="3" style="animation-delay:3.4s"></circle>
+      </g>
+
+      <!-- balloon -->
+      <g class="balloon-group">
+        <g class="stroke">
+          <circle class="draw" cx="1190" cy="120" r="26"></circle>
+          <path class="draw" d="M1180 143 l4 14 h12 l4 -14"></path>
+          <path class="draw" d="M1184 157 v10 h12 v-10"></path>
+        </g>
+        <circle class="lamp-light" cx="1190" cy="120" r="4"></circle>
+      </g>
+
+      <!-- street lamps -->
+      <g class="stroke">
+        <path class="draw" d="M340 410 v-60 q0 -12 12 -12 h10"></path>
+        <path class="draw" d="M860 410 v-60 q0 -12 -12 -12 h-10"></path>
+      </g>
+      <circle class="lamp-light" cx="368" cy="338" r="4.5"></circle>
+      <circle class="lamp-light" cx="832" cy="338" r="4.5" style="animation-delay:1.6s"></circle>
+
+      <!-- car -->
+      <g class="car-group">
+        <g class="stroke">
+          <path class="draw" d="M-60 402 h6 l8 -10 h26 l8 10 h10 q4 0 4 4 v0 h-66 v0 q0 -4 4 -4 z"></path>
+          <circle class="draw" cx="-44" cy="407" r="4"></circle>
+          <circle class="draw" cx="-16" cy="407" r="4"></circle>
+        </g>
+        <circle class="lamp-light" cx="0" cy="400" r="2.5"></circle>
+      </g>
+
+      <!-- windows injected by site.js -->
+      <g id="win-layer"></g>
+    </svg>
+  </div>
+  <div class="hero-ground"></div>
+
+  <div class="scroll-cue">
+    <span class="mono en">SCROLL</span>
+    <span class="stem"></span>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>LIGHT UP THE CITY <i>●</i> 照明設計 <i>●</i> 電気設備 <i>●</i> LIGHTING DESIGN <i>●</i> 街をたのしく <i>●</i> FUTURE &amp; WAKUWAKU <i>●</i></span>
+    <span>LIGHT UP THE CITY <i>●</i> 照明設計 <i>●</i> 電気設備 <i>●</i> LIGHTING DESIGN <i>●</i> 街をたのしく <i>●</i> FUTURE &amp; WAKUWAKU <i>●</i></span>
+  </div>
+</div>
+
+<!-- ============ STORY ============ -->
+<section class="section" id="story" data-screen-label="Story">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">01</span>
+      <h2 class="label en">STORY</h2>
+      <span class="label-jp">私たちの物語</span>
+    </div>
+    <div class="story-grid">
+      <p class="story-statement reveal">夜の街を見上げたとき、<br>窓の<em class="lit" style="font-style:normal;">ひとつひとつの光</em>に、<br>誰かの暮らしがある。</p>
+      <div class="story-body reveal" data-delay="1">
+        <p>アカリトは、照明と電気のちからで「街のわくわく」をつくる会社です。オフィスの一灯から、商業施設のファサード、夜の遊園地まで。私たちが手がけるのは、ただの設備ではなく、そこに集う人の気持ちを少しだけ明るくする仕掛けです。</p>
+        <p>光は、最小の建築だと考えています。図面のいちばん最後に引かれる線が、街のいちばん最初の風景になる。その瞬間のために、今日も現場に立っています。</p>
+        <a class="link-arrow en" href="#services">OUR MISSION<span class="arr"></span></a>
+      </div>
+    </div>
+
+    <div class="concepts">
+      <article class="concept reveal">
+        <span class="ix">C-01</span>
+        <div class="icon">
+          <svg viewBox="0 0 90 84">
+            <path class="stroke" d="M45 8 a24 24 0 0 1 24 24 c0 10 -6 15 -9 21 l-2 6 h-26 l-2 -6 c-3 -6 -9 -11 -9 -21 a24 24 0 0 1 24 -24 z"></path>
+            <path class="stroke" d="M36 66 h18 M38 72 h14"></path>
+            <circle class="glowpt" cx="45" cy="32" r="5"></circle>
+          </svg>
+        </div>
+        <h3>あかり、<em>さき</em>に。</h3>
+        <p>機能としての明るさの先にある、情緒としての明るさをデザインします。照度計に映らない価値こそ、私たちの仕事です。</p>
+      </article>
+      <article class="concept reveal" data-delay="1">
+        <span class="ix">C-02</span>
+        <div class="icon">
+          <svg viewBox="0 0 90 84">
+            <path class="stroke" d="M10 70 h70 M18 70 V38 h16 v32 M40 70 V22 h18 v48 M64 70 V46 h12 v24"></path>
+            <circle class="glowpt" cx="49" cy="34" r="4"></circle>
+            <circle class="glowpt" cx="26" cy="48" r="3"></circle>
+          </svg>
+        </div>
+        <h3>街を、<em>回路</em>に。</h3>
+        <p>建物単体ではなく、街区全体をひとつの回路と捉える設計思想。エネルギーも、にぎわいも、滞りなく巡らせます。</p>
+      </article>
+      <article class="concept reveal" data-delay="2">
+        <span class="ix">C-03</span>
+        <div class="icon">
+          <svg viewBox="0 0 90 84">
+            <circle class="stroke" cx="45" cy="42" r="28"></circle>
+            <path class="stroke" d="M45 14 v-8 M45 78 v-8 M73 42 h8 M9 42 h8 M64 23 l6 -6 M20 67 l6 -6 M64 61 l6 6 M20 17 l6 6"></path>
+            <circle class="glowpt" cx="45" cy="42" r="5"></circle>
+          </svg>
+        </div>
+        <h3>未来に、<em>点灯</em>。</h3>
+        <p>再生可能エネルギーとスマート制御で、10年先も誇れるインフラを。次の世代が見上げる夜空まで設計します。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services" data-screen-label="What We Do">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">02</span>
+      <h2 class="label en">WHAT WE DO</h2>
+      <span class="label-jp">事業内容</span>
+    </div>
+
+    <div class="services-intro">
+      <h3 class="reveal">企画から保守まで、<br>光のライフサイクルすべてを。</h3>
+      <div class="reveal" data-delay="1">
+        <p class="desc">構想段階のスケッチから、竣工後のメンテナンスまで一気通貫。照明デザイナー・電気主任技術者・施工管理者がひとつのチームで動くから、図面と現場のあいだに段差がありません。</p>
+        <ul class="tag-row">
+          <li>照明デザイン</li>
+          <li>電気設備設計</li>
+          <li>施工管理</li>
+          <li>スマート制御</li>
+          <li>省エネ改修</li>
+          <li>保守・点検</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="service-rows">
+      <a class="service-row reveal" href="#contact">
+        <span class="s-num">S-01</span>
+        <span class="s-main">
+          <span class="s-en en">Lighting Design</span>
+          <span class="s-jp">照明デザイン・光環境設計</span>
+        </span>
+        <span class="s-desc">空間の用途と物語に合わせ、光の質・色・リズムを設計。模型とシミュレーションで竣工前に夜を体験できます。</span>
+      </a>
+      <a class="service-row reveal" href="#contact">
+        <span class="s-num">S-02</span>
+        <span class="s-main">
+          <span class="s-en en">Electrical Works</span>
+          <span class="s-jp">電気設備設計・施工</span>
+        </span>
+        <span class="s-desc">受変電から弱電まで、建物の神経網をまるごと。安全と美観を両立する納まりにこだわります。</span>
+      </a>
+      <a class="service-row reveal" href="#contact">
+        <span class="s-num">S-03</span>
+        <span class="s-main">
+          <span class="s-en en">Smart Control</span>
+          <span class="s-jp">スマート照明制御・IoT連携</span>
+        </span>
+        <span class="s-desc">人流・時刻・天候に応じて街の表情を変える制御システム。光をプログラマブルにします。</span>
+      </a>
+      <a class="service-row reveal" href="#contact">
+        <span class="s-num">S-04</span>
+        <span class="s-main">
+          <span class="s-en en">Maintenance</span>
+          <span class="s-jp">保守・省エネ改修</span>
+        </span>
+        <span class="s-desc">点検データを資産として蓄積し、計画的な更新を提案。灯りを絶やさないことも、設計の一部です。</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORKS ============ -->
+<section class="section works" id="works" data-screen-label="Works">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">03</span>
+      <h2 class="label en">WORKS</h2>
+      <span class="label-jp">施工事例</span>
+    </div>
+
+    <div class="works-grid">
+      <a class="work-card wide-l reveal" href="#contact">
+        <figure class="work-frame">
+          <img src="img/work-promenade.png" alt="川辺のプロムナード 夜間景観照明">
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        </figure>
+        <div class="work-meta">
+          <h4>川辺のプロムナード 夜間景観照明</h4>
+          <span class="cat en">PUBLIC / 2025</span>
+        </div>
+      </a>
+      <a class="work-card wide-r reveal" data-delay="1" href="#contact">
+        <figure class="work-frame">
+          <img src="img/work-ferris.png" alt="港の観覧車 演出照明リニューアル">
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        </figure>
+        <div class="work-meta">
+          <h4>港の観覧車 演出照明リニューアル</h4>
+          <span class="cat en">ENTERTAINMENT / 2025</span>
+        </div>
+      </a>
+      <a class="work-card wide-r reveal" href="#contact">
+        <figure class="work-frame">
+          <img src="img/work-office.png" alt="ミッドタウンオフィス 電気設備一式">
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        </figure>
+        <div class="work-meta">
+          <h4>ミッドタウンオフィス 電気設備一式</h4>
+          <span class="cat en">OFFICE / 2024</span>
+        </div>
+      </a>
+      <a class="work-card wide-l reveal" data-delay="1" href="#contact">
+        <figure class="work-frame">
+          <img src="img/work-station.png" alt="駅前ファサード ライトアップ計画">
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        </figure>
+        <div class="work-meta">
+          <h4>駅前ファサード ライトアップ計画</h4>
+          <span class="cat en">FACADE / 2024</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="works-foot reveal">
+      <a class="link-arrow en" href="#contact">VIEW ALL WORKS<span class="arr"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOPICS ============ -->
+<section class="section" id="topics" data-screen-label="Topics">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">04</span>
+      <h2 class="label en">TOPICS</h2>
+      <span class="label-jp">お知らせ</span>
+    </div>
+    <div class="topics-list reveal">
+      <a class="topic" href="#contact">
+        <time class="en">2026.05.28</time>
+        <span class="chip en">NEWS</span>
+        <h4>本社ショールーム「あかりのへや」をリニューアルしました</h4>
+        <span class="go en">→</span>
+      </a>
+      <a class="topic" href="#contact">
+        <time class="en">2026.04.14</time>
+        <span class="chip en">WORKS</span>
+        <h4>港の観覧車 演出照明が「夜景デザインアワード2026」を受賞</h4>
+        <span class="go en">→</span>
+      </a>
+      <a class="topic" href="#contact">
+        <time class="en">2026.03.02</time>
+        <span class="chip en">RECRUIT</span>
+        <h4>2027年度 新卒採用エントリーの受付を開始しました</h4>
+        <span class="go en">→</span>
+      </a>
+      <a class="topic" href="#contact">
+        <time class="en">2026.01.20</time>
+        <span class="chip en">NEWS</span>
+        <h4>スマート街路灯の実証実験を中央区エリアで開始</h4>
+        <span class="go en">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section" id="contact" data-screen-label="Contact CTA">
+  <div class="wrap">
+    <div class="cta-grid">
+      <a class="cta-panel reveal" href="#contact">
+        <span class="mono en">CONTACT</span>
+        <h3 class="en">Let's light up<br>your project.</h3>
+        <p>照明・電気設備のご相談はこちらから。小さな一灯のご相談も歓迎です。</p>
+        <span class="link-arrow en">GET IN TOUCH<span class="arr"></span></span>
+      </a>
+      <a class="cta-panel reveal" data-delay="1" href="#contact">
+        <span class="mono en">RECRUIT</span>
+        <h3 class="en">Work with<br>light &amp; future.</h3>
+        <p>街のわくわくを一緒につくる仲間を募集しています。職種・経験は問いません。</p>
+        <span class="link-arrow en">JOIN OUR TEAM<span class="arr"></span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer" data-screen-label="Footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand"><span class="dot"></span><span class="en">AKARITO</span><small>アカリト電設</small></span>
+        <p class="tagline">街に、あかりを。<br>未来に、わくわくを。</p>
+      </div>
+      <div class="footer-col">
+        <span class="mono en">SITEMAP</span>
+        <ul>
+          <li><a href="#story">STORY — 私たちの物語</a></li>
+          <li><a href="#services">WHAT WE DO — 事業内容</a></li>
+          <li><a href="#works">WORKS — 施工事例</a></li>
+          <li><a href="#topics">TOPICS — お知らせ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <span class="mono en">COMPANY</span>
+        <address>
+          株式会社アカリト電設<br>
+          〒104-0061<br>
+          東京都中央区銀座 8-21-1<br>
+          TEL 03-0000-0000<br>
+          （架空のブランドです）
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="mono en">© 2026 AKARITO Inc.</span>
+      <span class="mono en">LIGHT UP THE CITY</span>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+
+</body>
+</html>
